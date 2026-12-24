@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Sign In | Vikas Prajapati</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth">
+    <a href="index.html" class="logo">VIKAS.</a>
+    <h1>Sign In</h1>
+    <p class="demo-note">Demo only: no account is created and nothing is saved. Do not enter a real password.</p>
+
+    <!-- Inputs have no "name", so nothing is sent. Connect a backend here later. -->
+    <form class="auth-form" method="post">
+      <label for="email">Email</label>
+      <input type="email" id="email" autocomplete="email" required>
+      <label for="password">Password</label>
+      <div class="password-row">
+        <input type="password" id="password" autocomplete="current-password" required>
+        <button type="button" class="show-password" data-target="password">Show</button>
+      </div>
+      <label class="check"><input type="checkbox" id="remember"> Remember Me</label>
+      <a href="#" id="forgot-password">Forgot Password?</a>
+      <button type="submit" class="btn">Sign In</button>
+      <p class="form-message" role="status"></p>
+    </form>
+
+    <p>New here? <a href="signup.html">Create an account</a></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

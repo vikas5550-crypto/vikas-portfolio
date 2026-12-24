@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Vikas Prajapati, Junior Full Stack Developer based in Pune, India.">
+  <title>Vikas Prajapati | Junior Full Stack Developer</title>
+
+  <!-- Inter font: 400 for body, 600 for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#home" class="logo">VIKAS.</a>
+
+      <!-- Hamburger button: visible only on mobile (CSS later) -->
+      <button type="button" id="menu-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">&#9776;</button>
+
+      <ul id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle">Dark Mode</button>
+        <a href="resume.pdf" download class="btn">Download Resume</a>
+        <a href="signin.html">Sign In</a>
+        <a href="signup.html">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="hero-text">
+        <h1>Hello, I'm Vikas Prajapati.</h1>
+        <p class="hero-role">Junior Full Stack Developer</p>
+        <p>I'm a BBA (CA) graduate from Pune who enjoys building web applications. I work with HTML, CSS, JavaScript and MySQL, and I'm currently learning React.js.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+      </div>
+      <img src="images/profile.jpg" alt="Portrait of Vikas Prajapati" class="hero-photo" width="320" height="427">
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I completed my BBA (Computer Applications) from Savitribai Phule Pune University in 2026. I'm interested in web development and like understanding how an application works, from the page you see to the data behind it.</p>
+
+      <h3>Career Objective</h3>
+      <p>I'm looking for a Junior Full Stack Developer or Junior Web Developer role where I can apply what I know, learn new technologies and contribute to the team.</p>
+
+      <h3>Learning Journey</h3>
+      <ul>
+        <li>Worked on academic projects in a team of four during my second and third years of BBA (CA).</li>
+        <li>Full Stack Development training at YES Infotech: 6 months of theory and 2 months of practical work.</li>
+        <li>Currently learning React.js.</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>MySQL</li>
+        <li>React.js (Learning)</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project-card">
+        <h3>AI Chat Application</h3>
+        <p>A chat application built as a college project. <!-- TODO: what it does and your part --></p>
+      </article>
+
+      <article class="project-card">
+        <h3>PET Adoption Website</h3>
+        <p>A pet adoption website built as a college project. <!-- TODO: features and your part --></p>
+      </article>
+
+      <article class="project-card">
+        <h3>KhelDangal Tournament Platform</h3>
+        <p>A platform for managing Free Fire tournaments. <!-- TODO: status and what works today --></p>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article class="card">
+        <h3>BBA (Computer Applications)</h3>
+        <p>Arham College, Savitribai Phule Pune University</p>
+        <p>Completed in 2026 | CGPI: 7.68</p>
+      </article>
+    </section>
+
+    <section id="certifications">
+      <h2>Training and Certifications</h2>
+      <article class="card">
+        <h3>Full Stack Development Training</h3>
+        <p>YES Infotech</p>
+        <p>6 months theory and 2 months practical</p>
+      </article>
+      <!-- Add more certificates here by copying the article above -->
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:vikasprajapati5550@gmail.com">vikasprajapati5550@gmail.com</a></li>
+        <!-- Phone is hidden to avoid spam calls. Remove the comment marks to show it.
+        <li>Phone: <a href="tel:+918983084344">+91 89830 84344</a></li>
+        -->
+        <li><a href="https://www.linkedin.com/in/vikas-prajapati-2b3702412" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/vikas5550-crypto" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+
+      <form id="contact-form" action="https://formsubmit.co/vikasprajapati5550@gmail.com" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <!-- Spam trap: people do not see it, bots fill it -->
+        <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off">
+        <input type="hidden" name="_subject" value="New message from portfolio">
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Vikas Prajapati</p>
+    <p>
+      <a href="https://www.linkedin.com/in/vikas-prajapati-2b3702412" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/vikas5550-crypto" target="_blank" rel="noopener">GitHub</a>
+    </p>
+    <a href="#home">Back to Top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
